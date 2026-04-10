@@ -24,9 +24,9 @@ The remote execution layer is intentionally abstracted.
 
 Relevant files:
 
-- [src/serverless_shannon/backend.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/backend.py)
-- [src/serverless_shannon/dispatcher.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/dispatcher.py)
-- [src/serverless_shannon/daytona_runner.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/daytona_runner.py)
+- [src/serverless_shannon/backend.py](../src/serverless_shannon/backend.py)
+- [src/serverless_shannon/dispatcher.py](../src/serverless_shannon/dispatcher.py)
+- [src/serverless_shannon/daytona_runner.py](../src/serverless_shannon/daytona_runner.py)
 
 Meaning:
 
@@ -55,9 +55,9 @@ That does not fit the desired Daytona serverless model cleanly.
 
 So the image used here prefers a flattened runtime:
 
-- [infra/daytona/run-shannon-lite-standalone.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-lite-standalone.sh)
-- [infra/daytona/run-shannon-job.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-job.sh)
-- [infra/daytona/shannon-sandbox.Dockerfile](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/shannon-sandbox.Dockerfile)
+- [infra/daytona/run-shannon-lite-standalone.sh](../infra/daytona/run-shannon-lite-standalone.sh)
+- [infra/daytona/run-shannon-job.sh](../infra/daytona/run-shannon-job.sh)
+- [infra/daytona/shannon-sandbox.Dockerfile](../infra/daytona/shannon-sandbox.Dockerfile)
 
 That flattened runtime:
 
@@ -122,21 +122,21 @@ After that, the next likely blockers will be placeholder values for:
 
 Read in this order:
 
-1. [README.md](/mnt/d/Downloads/Riipen/serverless-shannon/README.md)
-2. [docs/daytona-first-run.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/daytona-first-run.md)
-3. [docs/upstream-findings.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/upstream-findings.md)
+1. [README.md](../README.md)
+2. [docs/daytona-first-run.md](../docs/daytona-first-run.md)
+3. [docs/upstream-findings.md](../docs/upstream-findings.md)
 4. this handoff file
-5. [docs/project-report.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/project-report.md)
+5. [docs/project-report.md](../docs/project-report.md)
 
 Then inspect implementation files in this order:
 
-1. [src/serverless_shannon/config.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/config.py)
-2. [src/serverless_shannon/cli.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/cli.py)
-3. [src/serverless_shannon/dispatcher.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/dispatcher.py)
-4. [src/serverless_shannon/daytona_runner.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/daytona_runner.py)
-5. [src/serverless_shannon/job_script.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/job_script.py)
-6. [infra/daytona/run-shannon-job.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-job.sh)
-7. [infra/daytona/run-shannon-lite-standalone.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-lite-standalone.sh)
+1. [src/serverless_shannon/config.py](../src/serverless_shannon/config.py)
+2. [src/serverless_shannon/cli.py](../src/serverless_shannon/cli.py)
+3. [src/serverless_shannon/dispatcher.py](../src/serverless_shannon/dispatcher.py)
+4. [src/serverless_shannon/daytona_runner.py](../src/serverless_shannon/daytona_runner.py)
+5. [src/serverless_shannon/job_script.py](../src/serverless_shannon/job_script.py)
+6. [infra/daytona/run-shannon-job.sh](../infra/daytona/run-shannon-job.sh)
+7. [infra/daytona/run-shannon-lite-standalone.sh](../infra/daytona/run-shannon-lite-standalone.sh)
 
 ## What to do next
 

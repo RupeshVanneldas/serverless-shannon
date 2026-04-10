@@ -47,20 +47,20 @@ That means a single Daytona sandbox image is not the whole Shannon stack by itse
 
 ## Project layout
 
-- [src/serverless_shannon/backend.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/backend.py)
-- [src/serverless_shannon/dispatcher.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/dispatcher.py)
-- [src/serverless_shannon/cli.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/cli.py)
-- [src/serverless_shannon/daytona_runner.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/daytona_runner.py)
-- [src/serverless_shannon/job_script.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/job_script.py)
-- [infra/daytona/shannon-sandbox.Dockerfile](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/shannon-sandbox.Dockerfile)
-- [.github/workflows/shannon-dispatch.yml](/mnt/d/Downloads/Riipen/serverless-shannon/.github/workflows/shannon-dispatch.yml)
+- [src/serverless_shannon/backend.py](src/serverless_shannon/backend.py)
+- [src/serverless_shannon/dispatcher.py](src/serverless_shannon/dispatcher.py)
+- [src/serverless_shannon/cli.py](src/serverless_shannon/cli.py)
+- [src/serverless_shannon/daytona_runner.py](src/serverless_shannon/daytona_runner.py)
+- [src/serverless_shannon/job_script.py](src/serverless_shannon/job_script.py)
+- [infra/daytona/shannon-sandbox.Dockerfile](infra/daytona/shannon-sandbox.Dockerfile)
+- [.github/workflows/shannon-dispatch.yml](.github/workflows/shannon-dispatch.yml)
 
 ## Handoff docs
 
 For the final project handoff and full chronology, read:
 
-- [docs/handoff.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/handoff.md)
-- [docs/project-report.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/project-report.md)
+- [docs/handoff.md](docs/handoff.md)
+- [docs/project-report.md](docs/project-report.md)
 
 ## Local bootstrap
 
@@ -193,11 +193,11 @@ I inspected the public `keygraph/shannon:latest` image locally and confirmed:
 - the worker accepts `webUrl`, `repoPath`, `--task-queue`, optional `--config`, optional `--output`, and optional `--pipeline-testing`
 - there is no `shannon` executable on `PATH`
 
-So the project does not use that worker path by default anymore. The wrapper in [infra/daytona/run-shannon-job.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-job.sh) now defaults to the Lite runtime and only uses the worker path when `SHANNON_RUNTIME=worker` is explicitly selected.
+So the project does not use that worker path by default anymore. The wrapper in [infra/daytona/run-shannon-job.sh](infra/daytona/run-shannon-job.sh) now defaults to the Lite runtime and only uses the worker path when `SHANNON_RUNTIME=worker` is explicitly selected.
 
 ## GitHub Actions behavior
 
-The workflow at [.github/workflows/shannon-dispatch.yml](/mnt/d/Downloads/Riipen/serverless-shannon/.github/workflows/shannon-dispatch.yml):
+The workflow at [.github/workflows/shannon-dispatch.yml](.github/workflows/shannon-dispatch.yml):
 
 - triggers on pushes to `dev` and `test`
 - ignores `security-reports/**`
@@ -213,7 +213,7 @@ Given the current access model you described, the most practical first real run 
 - OpenRouter via the flattened router-compatible runtime
 - a registry image that Daytona can pull
 
-The step-by-step notes for that path are in [docs/daytona-first-run.md](/mnt/d/Downloads/Riipen/serverless-shannon/docs/daytona-first-run.md).
+The step-by-step notes for that path are in [docs/daytona-first-run.md](docs/daytona-first-run.md).
 
 ## Suggested next step
 

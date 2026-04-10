@@ -69,13 +69,13 @@ Created areas included:
 
 Core files created during this phase:
 
-- [pyproject.toml](/mnt/d/Downloads/Riipen/serverless-shannon/pyproject.toml)
-- [src/serverless_shannon/cli.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/cli.py)
-- [src/serverless_shannon/config.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/config.py)
-- [src/serverless_shannon/job_script.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/job_script.py)
-- [src/serverless_shannon/daytona_runner.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/daytona_runner.py)
-- [infra/daytona/shannon-sandbox.Dockerfile](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/shannon-sandbox.Dockerfile)
-- [.github/workflows/shannon-dispatch.yml](/mnt/d/Downloads/Riipen/serverless-shannon/.github/workflows/shannon-dispatch.yml)
+- [pyproject.toml](../pyproject.toml)
+- [src/serverless_shannon/cli.py](../src/serverless_shannon/cli.py)
+- [src/serverless_shannon/config.py](../src/serverless_shannon/config.py)
+- [src/serverless_shannon/job_script.py](../src/serverless_shannon/job_script.py)
+- [src/serverless_shannon/daytona_runner.py](../src/serverless_shannon/daytona_runner.py)
+- [infra/daytona/shannon-sandbox.Dockerfile](../infra/daytona/shannon-sandbox.Dockerfile)
+- [.github/workflows/shannon-dispatch.yml](../.github/workflows/shannon-dispatch.yml)
 
 ## Early architecture decision: separate orchestration from backend
 
@@ -86,8 +86,8 @@ After the user clarified that the employer may later use other serverless platfo
 
 This produced:
 
-- [src/serverless_shannon/backend.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/backend.py)
-- [src/serverless_shannon/dispatcher.py](/mnt/d/Downloads/Riipen/serverless-shannon/src/serverless_shannon/dispatcher.py)
+- [src/serverless_shannon/backend.py](../src/serverless_shannon/backend.py)
+- [src/serverless_shannon/dispatcher.py](../src/serverless_shannon/dispatcher.py)
 
 Outcome:
 
@@ -185,8 +185,8 @@ That runtime:
 
 Files implementing that:
 
-- [infra/daytona/run-shannon-lite-standalone.sh](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/run-shannon-lite-standalone.sh)
-- [infra/daytona/router-config.template.json](/mnt/d/Downloads/Riipen/serverless-shannon/infra/daytona/router-config.template.json)
+- [infra/daytona/run-shannon-lite-standalone.sh](../infra/daytona/run-shannon-lite-standalone.sh)
+- [infra/daytona/router-config.template.json](../infra/daytona/router-config.template.json)
 
 This was one of the most important outcomes of the whole effort.
 
@@ -267,7 +267,7 @@ Outcome:
 Resolution:
 
 - determine the minimum valid config shape from upstream schema
-- create [configs/smoke-minimal.yaml](/mnt/d/Downloads/Riipen/serverless-shannon/configs/smoke-minimal.yaml)
+- create [configs/smoke-minimal.yaml](../configs/smoke-minimal.yaml)
 
 ### Smoke test 3
 
@@ -351,7 +351,7 @@ Why this matters:
 
 Relevant file:
 
-- [.github/workflows/shannon-dispatch.yml](/mnt/d/Downloads/Riipen/serverless-shannon/.github/workflows/shannon-dispatch.yml)
+- [.github/workflows/shannon-dispatch.yml](../.github/workflows/shannon-dispatch.yml)
 
 ## Security and secret handling
 
@@ -373,8 +373,8 @@ The ignore rules were tightened to exclude:
 
 Relevant files:
 
-- [.gitignore](/mnt/d/Downloads/Riipen/serverless-shannon/.gitignore)
-- [.gitattributes](/mnt/d/Downloads/Riipen/serverless-shannon/.gitattributes)
+- [.gitignore](../.gitignore)
+- [.gitattributes](../.gitattributes)
 
 ## Current `.env` expectations
 
