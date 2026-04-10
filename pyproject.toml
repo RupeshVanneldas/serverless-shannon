@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serverless-shannon"
+version = "0.1.0"
+description = "Dispatch Shannon scans to Daytona sandboxes and push reports back to GitHub."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "daytona>=0.19.0",
+]
+
+[project.scripts]
+serverless-shannon = "serverless_shannon.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

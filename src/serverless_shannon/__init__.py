@@ -1,0 +1,2 @@
+"""Serverless Shannon dispatcher."""
+
